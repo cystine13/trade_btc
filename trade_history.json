@@ -50559,5 +50559,17 @@
         "sell_total": 14342,
         "sell_date": "2026-11-29T01:14:59+09:00",
         "position": 75
+    },
+    "4233": {
+        "uuid": "55ef0cc4-1e56-4abf-914c-373e1f0823bb",
+        "date": "2026-11-29T19:14:59+09:00",
+        "btc_amount": 0.00018021,
+        "buy_price": 79726000,
+        "buy_total": 14375,
+        "status": "holding",
+        "sell_price": null,
+        "sell_total": null,
+        "sell_date": null,
+        "position": 75
     }
 }
