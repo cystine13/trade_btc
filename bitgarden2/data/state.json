@@ -69413,5 +69413,19 @@
         "bloom_uuid": "50013ef1-f1ac-4521-b34a-4076810e6bc4",
         "status": "growing",
         "growing_count_at_plant": 58
+    },
+    {
+        "seed_id": "BTC-1387",
+        "coin": "BTC",
+        "seed_uuid": "0b3f3f4a-fa5a-4323-8020-2bb93a3fe352",
+        "seed_time": "2026-12-03T06:27:48+09:00",
+        "seed_size": 4999.43475,
+        "bloom_amount": 6.245e-05,
+        "seed_fee": 2.499717375,
+        "seed_price": 80055000.0,
+        "bloom_price": 80295000.0,
+        "bloom_uuid": "06084fd2-c7cf-4a0d-b380-acb0c25be10c",
+        "status": "growing",
+        "growing_count_at_plant": 62
     }
 ]
