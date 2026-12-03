@@ -496,5 +496,11 @@
         "cash_krw": 4955,
         "cash_ratio": 0.0049,
         "date": "2026-12-02"
+    },
+    {
+        "total_krw": 1042465,
+        "cash_krw": 9954,
+        "cash_ratio": 0.0095,
+        "date": "2026-12-04"
     }
 ]
