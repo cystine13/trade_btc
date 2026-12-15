@@ -71773,5 +71773,19 @@
         "profit": 9.999402004999657,
         "reservoir_amount": 9,
         "distributed_amount": 0.9994020049996575
+    },
+    {
+        "seed_id": "BTC-1449",
+        "coin": "BTC",
+        "seed_uuid": "7e88e406-0144-4126-80d3-e97cb3fc4d5b",
+        "seed_time": "2026-12-15T17:48:29+09:00",
+        "seed_size": 4999.665,
+        "bloom_amount": 8.25e-05,
+        "seed_fee": 2.4998325,
+        "seed_price": 60602000.0,
+        "bloom_price": 60783000.0,
+        "bloom_uuid": "9febd487-2e0b-4dd3-ab46-adcc46407cac",
+        "status": "growing",
+        "growing_count_at_plant": 67
     }
 ]
