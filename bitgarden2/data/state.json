@@ -72437,9 +72437,15 @@
         "bloom_amount": 0.0025641,
         "seed_fee": 2.4999975,
         "seed_price": 1949999.9999999998,
-        "bloom_price": 1955000.0,
+        "bloom_price": 1954999.9999999998,
         "bloom_uuid": "3235ce34-eae4-418e-a443-edfc20fb39d2",
-        "status": "growing",
-        "growing_count_at_plant": 63
+        "status": "bloomed",
+        "growing_count_at_plant": 63,
+        "bloom_time": "2026-12-17T20:10:04+09:00",
+        "bloom_size": 5012.8155,
+        "bloom_fee": 2.50640775,
+        "profit": 7.8140947499998115,
+        "reservoir_amount": 7,
+        "distributed_amount": 0.8140947499998115
     }
 ]
