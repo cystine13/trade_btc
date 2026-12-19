@@ -73011,5 +73011,19 @@
         "bloom_uuid": "d4300bdc-7391-4824-b323-e39810b474d7",
         "status": "growing",
         "growing_count_at_plant": 68
+    },
+    {
+        "seed_id": "ETH-2609",
+        "coin": "ETH",
+        "seed_uuid": "cb65b915-7781-4af3-a1e6-b2f12489fd57",
+        "seed_time": "2026-12-19T10:25:05+09:00",
+        "seed_size": 4999.98536,
+        "bloom_amount": 0.00237868,
+        "seed_fee": 2.49999268,
+        "seed_price": 2101999.9999999995,
+        "bloom_price": 2108000.0,
+        "bloom_uuid": "8942831f-98b4-4b63-bcd2-810192693d8e",
+        "status": "growing",
+        "growing_count_at_plant": 59
     }
 ]
