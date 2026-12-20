@@ -73311,5 +73311,19 @@
         "profit": 9.2446286799997,
         "reservoir_amount": 9,
         "distributed_amount": 0.24462867999969973
+    },
+    {
+        "seed_id": "ETH-2619",
+        "coin": "ETH",
+        "seed_uuid": "a0028df7-0444-43dd-be2e-ff9f927795f5",
+        "seed_time": "2026-12-20T18:39:28+09:00",
+        "seed_size": 4999.9826,
+        "bloom_amount": 0.00236966,
+        "seed_fee": 2.4999913,
+        "seed_price": 2110000.0,
+        "bloom_price": 2116000.0,
+        "bloom_uuid": "57ac0323-578a-4a88-bb59-8a5438113c29",
+        "status": "growing",
+        "growing_count_at_plant": 60
     }
 ]
