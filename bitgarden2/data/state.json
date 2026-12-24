@@ -74701,8 +74701,14 @@
         "seed_price": 66473999.99999999,
         "bloom_price": 66673000.0,
         "bloom_uuid": "1f77308b-ecf7-432d-9cdc-0ff253d05fd7",
-        "status": "growing",
-        "growing_count_at_plant": 66
+        "status": "bloomed",
+        "growing_count_at_plant": 66,
+        "bloom_time": "2026-12-25T00:10:16+09:00",
+        "bloom_size": 5014.47633,
+        "bloom_fee": 2.507238165,
+        "profit": 9.959797065000402,
+        "reservoir_amount": 9,
+        "distributed_amount": 0.9597970650004015
     },
     {
         "seed_id": "ETH-2649",
