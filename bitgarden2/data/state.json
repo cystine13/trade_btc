@@ -74181,10 +74181,16 @@
         "bloom_amount": 0.0024213,
         "seed_fee": 2.49999225,
         "seed_price": 2065000.0,
-        "bloom_price": 2071000.0,
+        "bloom_price": 2071000.0000000002,
         "bloom_uuid": "91e6fac9-9fbb-478a-b65a-c07d63b57391",
-        "status": "growing",
-        "growing_count_at_plant": 62
+        "status": "bloomed",
+        "growing_count_at_plant": 62,
+        "bloom_time": "2026-12-24T09:29:00+09:00",
+        "bloom_size": 5014.5123,
+        "bloom_fee": 2.50725615,
+        "profit": 9.520551600000752,
+        "reservoir_amount": 9,
+        "distributed_amount": 0.5205516000007524
     },
     {
         "seed_id": "BTC-1506",
