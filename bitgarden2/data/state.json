@@ -74481,10 +74481,16 @@
         "bloom_amount": 7.675e-05,
         "seed_fee": 2.499939375,
         "seed_price": 65145000.0,
-        "bloom_price": 65340000.0,
+        "bloom_price": 65340000.00000001,
         "bloom_uuid": "de854ade-f29a-4cb6-b26b-fc8b1d6d2053",
-        "status": "growing",
-        "growing_count_at_plant": 66
+        "status": "bloomed",
+        "growing_count_at_plant": 66,
+        "bloom_time": "2026-12-24T20:36:52+09:00",
+        "bloom_size": 5014.845,
+        "bloom_fee": 2.5074225,
+        "profit": 9.9588881250004,
+        "reservoir_amount": 9,
+        "distributed_amount": 0.9588881250003993
     },
     {
         "seed_id": "ETH-2646",
